@@ -621,10 +621,22 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
     </div>
   </header>
   <main>
+    <section class="auq-section" id="why" aria-labelledby="why-h">
+      <div class="auq-wrap">
+        <p class="auq-eyebrow">Why we ran this</p>
+        <h2 class="auq-h2" id="why-h">Why it matters which tool Claude Code picks</h2>
+        <p class="auq-lede">Developers now ask coding agents like Claude Code to add features for them. When they don&rsquo;t name a tool, the agent picks one, and that pick decides which vendor ends up in the project. We wanted to know how that pick is made.</p>
+        <ol class="auq-steps">
+      <li><strong>The objective.</strong> Find out whether Claude Code picks a different tool for the same feature depending on the project&rsquo;s tech stack, and whether it picks the same tool every time.</li>
+      <li><strong>Why it matters.</strong> If the pick changes by stack, a tool can be the agent&rsquo;s default on one stack and invisible on the next, and one set of content won&rsquo;t cover both. We tested both asking for advice and asking it to build, because being recommended and being installed aren&rsquo;t the same thing.</li>
+      <li><strong>Why it matters to you.</strong> If you sell a developer tool for sign-in, email, databases, payments, hosting or monitoring, this shows where Claude Code names you, whether it actually installs you, and how to test it for your own category.</li>
+    </ol>
+      </div>
+    </section>
     <section class="auq-section s3-key" aria-labelledby="key-h">
       <div class="auq-wrap">
         <p class="auq-eyebrow">Key numbers</p>
-        <h2 class="auq-h2" id="key-h">What we found, in six numbers</h2>
+        <h2 class="auq-h2" id="key-h">What we found</h2>
         <div class="auq-panelviz">
           <div class="auq-notch"><div class="auq-notch-in auq-pv"><p class="auq-pv-num">6<small> vs 0</small></p><h3>WorkOS: recommended vs used</h3><p>On React and Next.js, WorkOS was the single sign-on pick in 6 of 6 advice answers and was used in 0 of 6 builds. No single sign-on build on any stack used it.</p></div></div>
           <div class="auq-notch"><div class="auq-notch-in auq-pv"><p class="auq-pv-num">3<small> stacks, 3 picks</small></p><h3>Same question, different answers</h3><p>Sign-up and login: Django&rsquo;s built-in auth on Django, Supabase on React, Better Auth on Next.js. Each 3 of 3 runs.</p></div></div>
