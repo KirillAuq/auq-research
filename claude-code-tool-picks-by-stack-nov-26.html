@@ -558,6 +558,7 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
 .auq-root .s3-grid td small{display:block;font-family:var(--auq-mono);font-size:11.5px;color:var(--auq-faint);margin-top:3px}
 .auq-root .s3-grid td.s3-diff{color:#10CAE2}
 .auq-root .s3-wrapx{overflow-x:auto}
+.auq-root .auq-hero-sub.s3-sub2{margin-top:18px}
 .auq-root .s3-split{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
 .auq-root .s3-col{background:#111A21;border:1px solid rgba(255,255,255,.1);padding:22px 24px}
 .auq-root .s3-col h4{font-family:var(--auq-mono);font-weight:400;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:var(--auq-faint);margin:0 0 14px}
@@ -605,7 +606,8 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
       <div>
         <p class="auq-eyebrow">AUQ Study &middot; 165 Claude Code runs &middot; 3 tech stacks</p>
         <h1>Does Claude Code pick different developer tools <span>depending on your tech stack?</span></h1>
-        <p class="auq-hero-sub">Yes, for 5 of the 7 features we tested. By developer tools we mean the services and libraries an app is built with, like Stripe for payments, Supabase for a database or Sentry for monitoring. And when Claude Code builds the feature, it often doesn&rsquo;t use the vendor it recommended: on React and Next.js, WorkOS was its single sign-on pick in 6 of 6 answers and was used in 0 of 6 builds.</p>
+        <p class="auq-hero-sub">Yes, for 5 of the 7 features we tested. By developer tools we mean the services and libraries an app is built with, like Stripe for payments, Supabase for a database or Sentry for monitoring.</p>
+        <p class="auq-hero-sub s3-sub2">And when Claude Code builds the feature, it often doesn&rsquo;t use the vendor it recommended: on React and Next.js, WorkOS was its single sign-on pick in 6 of 6 answers and was used in 0 of 6 builds.</p>
         <p class="auq-hero-meta">Data pulled November 2026 &middot; Claude Code 2.1.330 &middot; Claude Opus 5.5</p>
         <a class="auq-btn" href="https://auq.io/contact-us/" data-auq-cta="hero">Test this for your product<span class="auq-btn-arrow" aria-hidden="true">&rarr;</span></a>
       </div>
@@ -624,18 +626,6 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
     </div>
   </header>
   <main>
-    <section class="auq-section" id="why" aria-labelledby="why-h">
-      <div class="auq-wrap">
-        <p class="auq-eyebrow">Why we ran this</p>
-        <h2 class="auq-h2" id="why-h">Why it matters which developer tools Claude Code picks</h2>
-        <p class="auq-lede">Developers now ask coding agents like Claude Code to add features for them. When they don&rsquo;t name a specific product, the agent picks one, and that pick decides which vendor ends up in the project. We wanted to know how that pick is made.</p>
-        <ol class="auq-steps">
-      <li><strong>The objective.</strong> Find out whether Claude Code picks a different developer tool for the same feature depending on the project&rsquo;s tech stack, and whether it picks the same one every time.</li>
-      <li><strong>Why it matters.</strong> If the pick changes by stack, a product can be the agent&rsquo;s default on one stack and invisible on the next, and one set of content won&rsquo;t cover both. We tested both asking for advice and asking it to build, because being recommended and being installed aren&rsquo;t the same thing.</li>
-      <li><strong>Why it matters to you.</strong> If you sell a developer tool for sign-in, email, databases, payments, hosting or monitoring, this shows where Claude Code names you, whether it actually installs you, and how to test it for your own category.</li>
-    </ol>
-      </div>
-    </section>
     <section class="auq-section s3-key" aria-labelledby="key-h">
       <div class="auq-wrap">
         <p class="auq-eyebrow">Key findings</p>
@@ -648,6 +638,18 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
           <div class="auq-notch"><div class="auq-notch-in auq-pv s3-learn"><h3>It answers from what it already knows, not the web</h3><p class="s3-stat">0 of 165<small> runs</small></p><p>Web search and page fetching were switched on and pre-approved in every session. Claude Code never used either one.</p></div></div>
           <div class="auq-notch"><div class="auq-notch-in auq-pv s3-learn"><h3>It leans on whatever is already connected</h3><p class="s3-stat">2 of 3<small> React builds</small></p><p>With a GitHub repo connected, it set up GitHub Pages, GitHub&rsquo;s own host. Without one, all 3 had reached for Claude Code&rsquo;s built-in claude.ai publishing instead of an outside host.</p></div></div>
         </div>
+      </div>
+    </section>
+    <section class="auq-section" id="why" aria-labelledby="why-h">
+      <div class="auq-wrap">
+        <p class="auq-eyebrow">Why we ran this</p>
+        <h2 class="auq-h2" id="why-h">Why it matters which developer tools Claude Code picks</h2>
+        <p class="auq-lede">Developers now ask coding agents like Claude Code to add features for them. When they don&rsquo;t name a specific product, the agent picks one, and that pick decides which vendor ends up in the project. We wanted to know how that pick is made.</p>
+        <ol class="auq-steps">
+      <li><strong>The objective.</strong> Find out whether Claude Code picks a different developer tool for the same feature depending on the project&rsquo;s tech stack, and whether it picks the same one every time.</li>
+      <li><strong>Why it matters.</strong> If the pick changes by stack, a product can be the agent&rsquo;s default on one stack and invisible on the next, and one set of content won&rsquo;t cover both. We tested both asking for advice and asking it to build, because being recommended and being installed aren&rsquo;t the same thing.</li>
+      <li><strong>Why it matters to you.</strong> If you sell a developer tool for sign-in, email, databases, payments, hosting or monitoring, this shows where Claude Code names you, whether it actually installs you, and how to test it for your own category.</li>
+    </ol>
       </div>
     </section>
     <section class="auq-section" id="method" aria-labelledby="method-h">
