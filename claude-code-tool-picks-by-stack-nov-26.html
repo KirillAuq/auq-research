@@ -638,7 +638,7 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
     <section class="auq-section" id="method" aria-labelledby="method-h">
       <div class="auq-wrap">
         <p class="auq-eyebrow">How we ran it</p>
-        <h2 class="auq-h2" id="method-h">Method and limitations</h2>
+        <h2 class="auq-h2" id="method-h">Method</h2>
         <p class="auq-lede">We built the same job board app in Django, React (Vite) and Next.js and asked Claude Code to add 7 common features without naming a tool. Each feature was tested two ways: asking what to use, and telling it to add the feature. We also asked the advice questions in an empty folder, as a no-project baseline.</p>
         <ol class="auq-steps">
       <li><strong>Same app, 3 stacks.</strong> A fresh Claude account built one job board per stack (companies post jobs, candidates apply), with no database, sign-in or outside services. We checked each one ran, then froze it. Every run started from an identical copy.</li>
@@ -648,7 +648,6 @@ th[aria-sort="ascending"] .auq-sort-ind, th[aria-sort="descending"] .auq-sort-in
       <li><strong>3 runs of everything.</strong> 3 stacks &times; 7 features &times; 2 modes &times; 3 runs, plus 21 baseline runs: 147 runs. Then 18 more hosting runs with each project connected to a GitHub repo: 165 in total.</li>
       <li><strong>Logged and coded.</strong> Every run&rsquo;s full log was saved. We coded the tool it named or used, whether it built the feature itself, and whether it stopped to ask. 10 rows were checked by hand against the raw logs.</li>
     </ol>
-    <div class="auq-callout"><p><strong>Limits.</strong> One model at one point in time (Claude Opus 5.5 in Claude Code 2.1.330, November 2026), small starter apps rather than real codebases, and 3 runs per test, so read the splits as patterns, not proof. In build mode Claude Code could install packages but couldn&rsquo;t deploy, sign up for services or reach other websites, so hosting picks come from the config it wrote and what it recommended. A few build commands, such as starting a server or setting environment variables first, were blocked, so some runs couldn&rsquo;t fully test their own work; package installs never were. Our first batch of build runs was discarded and re-run after we found the setup was blocking installs. 7 of 9 email builds stopped to ask, because the starter app has no sign-up to send a welcome email from.</p></div>
       </div>
     </section>
     <section class="auq-section" id="by-stack" aria-labelledby="by-stack-h">
