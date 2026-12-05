@@ -1,0 +1,92 @@
+{
+  "about": "Card content for the research studies block on auq.io. See CARDS.md. Newest study first is not required: the site sorts by \"published\".",
+  "studies": [
+    {
+      "page": "claude-code-tool-picks-by-stack-nov-26.html",
+      "published": "2026-11-28",
+      "tag": "AI coding agents",
+      "title": "Your stack changes what Claude Code picks",
+      "stat": "5/7",
+      "statLabel": "features got a different tool pick when the stack changed",
+      "chart": {
+        "type": "icons",
+        "items": [
+          { "label": "Sign up", "icon": "user", "on": true },
+          { "label": "SSO", "icon": "key", "on": true },
+          { "label": "Email", "icon": "email", "on": true },
+          { "label": "Database", "icon": "database", "on": true },
+          { "label": "Hosting", "icon": "cloud", "on": true },
+          { "label": "Payments", "icon": "card", "on": false },
+          { "label": "Monitoring", "icon": "vitals", "on": false }
+        ]
+      },
+      "legend": ["Pick changed", "Same pick"]
+    },
+    {
+      "page": "ai-answers-software-searches-nov-26.html",
+      "published": "2026-11-03",
+      "tag": "AI search",
+      "title": "AI sends your buyers to your competitors",
+      "stat": "2%",
+      "statLabel": "of citations go to the product being searched",
+      "chart": { "type": "dots", "value": 2, "of": 100 },
+      "legend": ["Product searched", "Other sources"]
+    },
+    {
+      "page": "dev-tool-homepage-headlines-oct-26.html",
+      "published": "2026-10-20",
+      "tag": "Dev-tool marketing",
+      "title": "Dev-tool homepages bury the promise",
+      "stat": "35/100",
+      "statLabel": "Dev-tool homepages lead with the buyer's promise",
+      "chart": { "type": "squares", "value": 35, "of": 100 },
+      "legend": ["Lead with it", "Bury it"]
+    },
+    {
+      "page": "ai-claude-vs-google-citations-oct.html",
+      "published": "2026-10-19",
+      "tag": "AI search",
+      "title": "Claude and Google cite different internets",
+      "stat": "54/100",
+      "statLabel": "searches where Claude and Google shared no source",
+      "chart": { "type": "donut", "value": 54, "of": 100 },
+      "legend": ["No shared source", "Some overlap"]
+    },
+    {
+      "page": "ai-overview-citation-signals-oct.html",
+      "published": "2026-10-19",
+      "tag": "AI search",
+      "title": "Vendor listicles win the AI Overview",
+      "stat": "53%",
+      "statLabel": "of top-3 citations go to vendor blogs and listicles",
+      "chart": {
+        "type": "bars",
+        "items": [
+          { "label": "Vendor and listicles", "value": 53, "on": true },
+          { "label": "Reddit and forums", "value": 15 },
+          { "label": "Vendor product pages", "value": 8 },
+          { "label": "YouTube", "value": 8 },
+          { "label": "News and media", "value": 7 }
+        ]
+      },
+      "legend": ["Vendor and listicles", "Other source types"]
+    },
+    {
+      "page": "ai-youtube-reddit-study-oct.html",
+      "published": "2026-10-08",
+      "tag": "AI search",
+      "title": "Google cites YouTube. ChatGPT doesn't.",
+      "stat": "70/99",
+      "statLabel": "Google AI Overviews answers cited YouTube",
+      "chart": {
+        "type": "grids",
+        "marker": "youtube",
+        "groups": [
+          { "label": "Google AI Overviews", "value": 70, "of": 99 },
+          { "label": "ChatGPT", "value": 0, "of": 99 }
+        ]
+      },
+      "legend": ["Cited YouTube", "No YouTube"]
+    }
+  ]
+}
